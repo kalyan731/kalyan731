@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Kalyan Kuruva 👋
 
-<!--
-**kalyan731/kalyan731** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+VIT-AP student building in Java, Python, React and Machine Learning / Deep Learning.
+AWS Certified Cloud Practitioner (CLF-C02).
 
-Here are some ideas to get you started:
+## Projects
+- **EduSphere** — Next.js + Firebase online learning platform with instructor dashboard and certificates
+- **MediCare Plus** — React + Supabase neighbourhood pharmacy app
+- **PackSure** — Legal Metrology packaged-commodities compliance platform
+- **DSA — LeetCode** — Java solutions organised by problem
+- **ML Challenge** — Python ML pipeline: candidate pairs, features, inference
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Java · Python · JavaScript · React · Next.js · Firebase · Supabase · ML/DL · AWS
+
+## Currently
+- Reinforcement Learning, NLP, Web Technologies
+- Low-light image enhancement with diffusion models (MR. Illuminate based)
+
+LeetCode: https://leetcode.com/u/kalyan_731-/
